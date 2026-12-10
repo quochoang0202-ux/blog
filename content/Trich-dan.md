@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# 💬 Trích dẫn
 
 > Những câu nói định hình cách tôi làm sales và dùng AI.
 

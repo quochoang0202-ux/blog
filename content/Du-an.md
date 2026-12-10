@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# 🗂️ Dự án
 
 > Các dự án tôi đang ấp ủ và triển khai — từ ý tưởng đến sản phẩm.
 

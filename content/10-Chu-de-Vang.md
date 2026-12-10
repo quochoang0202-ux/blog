@@ -8,7 +8,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# 📚 10 Chủ đề Vàng — Nguồn Content Không Bao Giờ Cạn
 
 > Mỗi chủ đề = 1 mỏ content. Mỗi mỏ khai thác được 10-20 bài. Dùng tri thức 8 năm + trải nghiệm AI của anh.
 

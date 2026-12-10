@@ -17,7 +17,6 @@ keyword: "bao nhiêu km thay nhớt xe tải"
 tags: [seo, geo, content, dau-nhot, xe-tai, bao-duong, totalenergies, rubia]
 source: TDS TotalEnergies RUBIA TIR 7400 15W-40 (VN) — Total Lubrifiants 11/2020; dothanhauto.com; otojac.com; carservice.michelin.vn
 ---
-# Xe tải thay nhớt bao nhiêu km? Hướng dẫn 5 bước đúng chuẩn
 
 Xe tải thay nhớt bao nhiêu km? Trả lời thẳng: phổ biến ở Việt Nam là **5.000 – 15.000 km**, tùy hãng xe, tải trọng và cách vận hành. Không có một con số chung cho mọi xe — mốc chuẩn nhất nằm trong sổ bảo dưỡng của từng chiếc. Bài này hướng dẫn 5 bước xác định đúng mốc, kèm bảng chuẩn theo nhóm xe và dung tích nhớt theo số xilanh.
 

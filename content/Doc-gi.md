@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# 📖 Đọc gì
 
 > Những cuốn sách và bài viết đã thay đổi cách tôi suy nghĩ về bán hàng, AI và cuộc sống.
 

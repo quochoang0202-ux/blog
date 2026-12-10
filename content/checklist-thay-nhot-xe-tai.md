@@ -14,7 +14,6 @@ utm-zalo: "https://quochoang0202-ux.github.io/blog/checklist-thay-nhot-xe-tai?ut
 utm-email: "https://quochoang0202-ux.github.io/blog/checklist-thay-nhot-xe-tai?utm_source=email&utm_medium=newsletter&utm_campaign=mmo-202612&utm_content=checklist-free-nut-cuoi"
 ---
 
-# Checklist thay nhớt xe tải: 10 điểm kiểm trước khi thay
 
 Trước khi thay nhớt xe tải, có 10 điểm cần kiểm — làm đúng thứ tự mất khoảng 10 phút, và nó chặn được gần hết các lỗi đắt tiền: thay nhầm cấp nhớt, đổ thiếu lít, thay xong không ghi mốc nên lần sau tính sai. Danh sách dưới đây in vừa một tờ A4, dán ở gara hoặc để trong hộp táp-lô.
 

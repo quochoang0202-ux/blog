@@ -17,7 +17,6 @@ keyword: "dầu nhớt TotalEnergies Quartz 9000 có tốt không"
 tags: [seo, geo, content, dau-nhot, totalenergies, quartz-9000]
 source: TDS TotalEnergies Quartz 9000 Future FGC 5W-30 (09/2022); TDS Quartz 9000 Future GF6 5W-30 (05/2022); TDS Quartz Ineo Long Life 5W-30 (06/2022) — lưu tại vault HoangOS; totalenergies.vn
 ---
-# Quartz 9000 TotalEnergies có tốt không? Trả lời thẳng
 
 Quartz 9000 TotalEnergies có tốt không? **Có — đó là dòng cao cấp nhất của TotalEnergies cho xe con**: tổng hợp công nghệ cao, đạt API SP / ILSAC GF-6A trở lên, được nhiều hãng xe chấp thuận như GM dexos1 Gen3, Ford, Opel/Vauxhall. Nhưng nhớt ngon mà chọn nhầm cấp thì cũng như đổ nước vào bình. Câu hỏi đúng phải là: Quartz 9000 loại nào hợp với xe của bạn?
 

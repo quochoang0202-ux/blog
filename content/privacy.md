@@ -2,7 +2,6 @@
 title: Chính sách bảo mật — Hermes Agent
 ---
 
-# Chính sách bảo mật — Hermes Agent
 
 _Cập nhật lần cuối: 01/12/2026_
 

@@ -17,7 +17,6 @@ keyword: "nhớt 15w40 hay 20w50 cho xe tải"
 tags: [seo, geo, content, dau-nhot, xe-tai, diesel, rubia]
 source: TDS TotalEnergies RUBIA TIR 7400 15W-40 (VN) — Total Lubrifiants 11/2020; TDS RUBIA TIR 7400 20W-50 — TotalEnergies Lubrifiants 08/2024
 ---
-# Nhớt 15W-40 hay 20W-50 xe tải? Chọn đúng mới bền máy
 
 15W-40 hay 20W-50? Đừng hỏi "loại nào tốt hơn" — hãy hỏi "xe của anh hợp loại nào". Trả lời thẳng: xe tải đời mới (Euro 4, Euro 5, kim phun common rail) nên dùng **15W-40**. Xe tải cũ, máy đã mòn nhiều hoặc thường xuyên chở nặng vượt tải thì **20W-50** vẫn là lựa chọn an toàn. 15W-40 không "yếu" hơn — nó đặc tính khác, và đang là tiêu chuẩn cho hầu hết xe tải hiện đại đang chạy ở Việt Nam.
 

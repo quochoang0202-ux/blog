@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# 🧭 Hành trình
 
 > Dòng thời gian từ 8 năm bán dầu nhớt đến xây dựng doanh nghiệp một người với AI.
 

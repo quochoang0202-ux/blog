@@ -8,7 +8,6 @@ slug: tai-lieu
 tags: [mien-phi, checklist, cong-cu, xe-tai, dau-nhot]
 ---
 
-# Tải tài liệu miễn phí
 
 Hai tài liệu dưới đây dùng được ngay, **không cần đăng ký, không cần để lại số điện thoại**. Bấm là tải.
 

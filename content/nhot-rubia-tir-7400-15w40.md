@@ -17,7 +17,6 @@ keyword: "nhớt Rubia TIR 7400 15W40"
 tags: [seo, geo, content, dau-nhot, xe-tai, diesel, totalenergies, rubia]
 source: TDS TotalEnergies RUBIA TIR 7400 15W-40 (VN) — Total Lubrifiants 11/2020; TDS RUBIA TIR 7400 20W-50 — TotalEnergies Lubrifiants 08/2024; hienlam.vn (Rubia XT API CF-4)
 ---
-# Nhớt Rubia TIR 7400 15W40: thông số TDS, xe nào dùng
 
 API CI-4/CH-4/SL, ACEA E7, SAE 15W-40. Nếu anh đang thấy những ký tự này trên can nhớt diesel mà không rõ xe mình dùng được không, bài này trả lời thẳng từ TDS hãng công bố: Rubia TIR 7400 15W40 là dầu động cơ diesel đường bộ gốc khoáng của TotalEnergies, khuyến nghị cho xe tải, xe buýt tiêu chuẩn khí thải Euro 3 và các thế hệ động cơ trước. Xe Euro 5 vẫn dùng được, nhưng phải là xe **không gắn lọc DPF**, và chu kỳ thay dầu theo đúng khuyến nghị của nhà sản xuất. Chỗ này nhiều trang bán hàng ghi thiếu, bài này nói rõ.
 

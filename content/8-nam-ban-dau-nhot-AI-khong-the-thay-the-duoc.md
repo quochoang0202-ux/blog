@@ -8,7 +8,6 @@ created: 2026-08-04
 source: "Kinh nghiệm 8 năm Sales dầu nhớt (Castrol, TotalEnergies)"
 ---
 
-# 8 năm bán dầu nhớt — AI không thể thay thế được những gì
 
 > 📝 **Nháp bài viết đầu tiên** — anh Hoàng duyệt/sửa trước khi xuất bản.
 > Kênh: LinkedIn (dài) + Facebook (rút gọn).

@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# 📚 Bài viết
 
 > Tất cả bài viết của tôi về **AI + Sales Skills + Doanh nghiệp một người** — thực chiến, không lý thuyết.
 

@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# ⏰ Bây giờ
 
 > Cập nhật: **08/2026** — trang này ghi những gì tôi đang làm, để bạn biết tôi đang ở đâu trong hành trình.
 

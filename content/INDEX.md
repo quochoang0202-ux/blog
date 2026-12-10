@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# Quốc Hoàng
 
 ## Sales · AI · Xây dựng doanh nghiệp một người
 

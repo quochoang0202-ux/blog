@@ -9,7 +9,6 @@ created: 2026-08-04
 updated: 2026-08-04
 ---
 
-# 🔗 Hệ sinh thái
 
 > Nơi kết nối với tôi và hệ thống tri thức của tôi.
 

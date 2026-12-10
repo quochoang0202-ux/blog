@@ -11,7 +11,6 @@ keyword: "liên hệ đăng ký cẩm nang dầu nhớt xe tải"
 tags: [lien-he, form, dang-ky, dau-nhot, xe-tai]
 ---
 
-# Liên hệ và đăng ký
 
 Trang này là kênh liên hệ duy nhất trên web: một **form 6 câu**, khoảng 1 phút. Ở đây không hiển thị số điện thoại hay email công khai — mọi yêu cầu đi qua form, và tôi trả lời trong **24 giờ làm việc**.
 
