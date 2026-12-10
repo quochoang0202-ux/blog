@@ -75,6 +75,8 @@ Rubia XT 15W40 (tên cũ là Rubia Fleet HD 300) là dòng phổ thông, chỉ �
 
 Giữa TIR 7400 15W40 và 20W50: cùng chất lượng, khác cấp nhớt. Bản 20W50 đặc hơn hẳn khi máy nóng (độ nhớt 100°C 18,7 so với 13,4), hợp máy cũ đã mòn nhiều hoặc xe hay chở quá tải. Xe đời mới Euro 3/4/5 thì cứ 15W40 mà dùng — khởi động nhẹ, tiết kiệm nhiên liệu hơn. Muốn hiểu sâu, xem thêm bài [[nhot-15w40-hay-20w50-cho-xe-tai|Nhớt 15W-40 hay 20W-50 cho xe tải]] trên blog này.
 
+Nếu bạn đang lên lịch thay nhớt cho cả đội xe chứ không chỉ một chiếc, bản [Checklist thay nhớt xe tải 10 điểm](/blog/checklist-thay-nhot-xe-tai) có thêm phần tính km còn lại và số lít cần mua theo từng nhóm xe.
+
 ## Câu hỏi thường gặp
 
 **Nhớt Rubia TIR 7400 15W40 dùng cho xe gì?**

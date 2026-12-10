@@ -81,6 +81,8 @@ Còn một lưu ý nữa: mua nhớt ở đại lý ủy quyền hoặc nơi ph�
 
 Bài liên quan trên cùng blog: [[nhot-rubia-tir-7400-15w40|Nhớt Rubia TIR 7400 15W40 — thông số TDS]] · [[bao-nhieu-km-thay-nhot-xe-tai|Xe tải thay nhớt bao nhiêu km là đúng]]
 
+Còn nếu bạn đang cân nhắc giữa nhiều loại nhớt cho cả đội xe, bước kiểm tra nhanh trước khi quyết định nằm ở [Checklist thay nhớt xe tải 10 điểm](/blog/checklist-thay-nhot-xe-tai) — có bảng đối chiếu cấp nhớt và dung tích theo nhóm xe.
+
 ## Câu hỏi thường gặp
 
 **Nhớt 15W-40 và 20W-50 khác nhau thế nào?**

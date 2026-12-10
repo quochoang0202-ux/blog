@@ -81,6 +81,8 @@ Giá Quartz 9000 phụ thuộc loại sản phẩm, quy cách đóng gói (can 4
 
 Hàng giả nhớt tổng hợp nhiều lắm. Mua ở đại lý ủy quyền TotalEnergies, kiểm tra tem chống giả, bao bì và hạn sử dụng trước khi thanh toán. Hàng rẻ hơn thị trường một nửa mà vẫn cam kết bảo hành chính hãng thì không có chuyện đó đâu.
 
+Nếu bạn cũng đang quản một đội xe tải bên cạnh xe con, bản [Checklist thay nhớt xe tải 10 điểm](/blog/checklist-thay-nhot-xe-tai) là bảng kiểm dùng chung cho cả hai loại xe.
+
 ## Câu hỏi thường gặp
 
 **Dầu nhớt TotalEnergies Quartz 9000 có tốt không?**

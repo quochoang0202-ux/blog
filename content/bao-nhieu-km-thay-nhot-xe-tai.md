@@ -87,6 +87,8 @@ Thay đúng km mà đổ nhầm loại nhớt thì cũng như không — chọn 
 
 Chi tiết hơn về chọn cấp độ nhớt, xem thêm bài [[nhot-15w40-hay-20w50-cho-xe-tai|Nhớt 15W-40 hay 20W-50 cho xe tải]] và cẩm nang [[nhot-rubia-tir-7400-15w40|Rubia TIR 7400 15W-40]] trên cùng blog.
 
+Muốn có bản in dùng ngay tại xe thì lấy [Checklist thay nhớt xe tải 10 điểm](/blog/checklist-thay-nhot-xe-tai) — một tờ A4, in ra dán ở gara, kèm công cụ tính số lít nhớt theo số xilanh.
+
 ## Câu hỏi thường gặp
 
 **Xe tải thay nhớt bao nhiêu km?**
