@@ -130,3 +130,77 @@ Link tải PDF + file bảng tính, dùng được ngay, không cần cài ứng
 ---
 
 **Nguồn số liệu kỹ thuật:** TDS TotalEnergies RUBIA TIR 7400 15W-40 (VN), RUBIA TIR 7400 20W-50, RUBIA FLEET HD 300/500/700/900 — TotalEnergies Lubrifiants (11/2020, 6/2022); sổ bảo dưỡng các dòng xe tải phổ biến tại Việt Nam.
+
+---
+
+<!-- FORM ĐĂNG KÝ NHẬN CẨM NANG (gửi về Cloudflare Worker, không lộ SĐT/email) -->
+<div class="dk-form" style="max-width:640px;margin:24px 0;padding:20px;border:1px solid var(--lightgray);border-radius:12px;background:var(--light);">
+  <h3 style="margin-top:0;">Đăng ký nhận bản đầu tiên (giá 99.000đ)</h3>
+  <p style="font-size:0.92rem;opacity:.85;">Ra mắt 15/01/2027. Đăng ký trước được nhận trước + khoá giá 99.000đ (giá chính thức 149.000đ). Không cần thanh toán gì hôm nay.</p>
+  <form id="dk-form" method="post" action="https://dang-ky.quochoang0202.workers.dev/" style="display:grid;gap:10px;">
+    <label>Tên anh/chị <span style="color:#c0392b">*</span>
+      <input name="ten" required maxlength="80" placeholder="Nguyễn Văn A" style="width:100%;padding:10px;border:1px solid var(--lightgray);border-radius:8px;background:var(--light);color:var(--dark);">
+    </label>
+    <label>Số xe / quy mô đội xe
+      <input name="so_xe" maxlength="40" placeholder="3 xe / 12 xe" style="width:100%;padding:10px;border:1px solid var(--lightgray);border-radius:8px;background:var(--light);color:var(--dark);">
+    </label>
+    <label>Loại xe chính
+      <select name="loai_xe" style="width:100%;padding:10px;border:1px solid var(--lightgray);border-radius:8px;background:var(--light);color:var(--dark);">
+        <option value="">— chọn —</option>
+        <option>Xe tải nhẹ dưới 3,5 tấn</option>
+        <option>Xe tải trung 3,5–10 tấn</option>
+        <option>Xe nặng / ben / đầu kéo</option>
+        <option>Nhiều loại</option>
+      </select>
+    </label>
+    <label>Tỉnh / thành đang chạy
+      <input name="tinh" maxlength="60" placeholder="Đồng Nai" style="width:100%;padding:10px;border:1px solid var(--lightgray);border-radius:8px;background:var(--light);color:var(--dark);">
+    </label>
+    <label>Biết đến từ đâu
+      <select name="kenh" style="width:100%;padding:10px;border:1px solid var(--lightgray);border-radius:8px;background:var(--light);color:var(--dark);">
+        <option value="">— chọn —</option>
+        <option>Google</option><option>Zalo</option><option>Facebook</option>
+        <option>Người quen giới thiệu</option><option>Khác</option>
+      </select>
+    </label>
+    <label>Muốn nhận gì trước
+      <select name="muon_nhan" style="width:100%;padding:10px;border:1px solid var(--lightgray);border-radius:8px;background:var(--light);color:var(--dark);">
+        <option>Cả hai tài liệu miễn phí</option>
+        <option>Checklist 10 điểm (miễn phí)</option>
+        <option>Công cụ tính nhớt Excel (miễn phí)</option>
+        <option>Cẩm nang đầy đủ + tư vấn</option>
+      </select>
+    </label>
+    <input type="hidden" name="ref" value="">
+    <button type="submit" style="padding:12px 18px;border:0;border-radius:8px;background:#0f62fe;color:#fff;font-weight:600;cursor:pointer;">Đăng ký nhận bản đầu tiên</button>
+  </form>
+  <p id="dk-msg" style="margin:12px 0 0;font-size:0.92rem;"></p>
+</div>
+<script>
+(function(){
+  var f=document.getElementById('dk-form'), m=document.getElementById('dk-msg');
+  if(!f) return;
+  f.querySelector('input[name="ref"]').value = location.pathname + location.search;
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var data = Object.fromEntries(new FormData(f).entries());
+    m.textContent = 'Đang gửi…';
+    fetch('https://dang-ky.quochoang0202.workers.dev/', {
+      method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data)
+    }).then(function(r){ return r.json(); }).then(function(j){
+      if(j.ok){
+        m.style.color = '#1e8e3e';
+        m.textContent = '✅ Đã ghi nhận (số thứ tự #' + j.thu_tu + '). Anh/chị sẽ được nhận bản đầu tiên trước ngày 15/01/2027. Hai tài liệu miễn phí tải được ngay ở trang Tải tài liệu.';
+        f.reset();
+      } else {
+        m.style.color = '#c0392b';
+        m.textContent = '⚠️ ' + (j.error || 'Chưa gửi được') + ' — anh/chị thử lại giúp.';
+      }
+    }).catch(function(){
+      m.style.color = '#c0392b';
+      m.textContent = '⚠️ Mất kết nối. Anh/chị thử lại giúp.';
+    });
+  });
+})();
+</script>
+
