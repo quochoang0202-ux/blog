@@ -68,7 +68,9 @@ Số lần thay/năm   = MAX( km mỗi tháng × 12 / chu kỳ km , 12 / chu k�
 Số lít cần/năm    = số lần × (dung tích thấp + dung tích cao) / 2
 ```
 
-Muốn nhận file Excel đã dựng sẵn công thức, [nhắn cho tôi qua Zalo](https://zalo.me/PLACEHOLDER_ZALO_OA?utm_source=blog&utm_medium=page&utm_campaign=mmo-202612&utm_content=checklist-free-cta-zalo) — ghi rõ "xin công cụ tính nhớt". Không cần để lại số điện thoại ở đâu cả, chỉ cần nhắn trong Zalo.
+**Tải bản in và công cụ, không cần đăng ký:** [Checklist 10 điểm — PDF 1 trang A4](/blog/files/checklist-thay-nhot-xe-tai.pdf) · [Công cụ tính số lít và lịch thay (Excel)](/blog/files/cong-cu-tinh-nhot-xe-tai.xlsx).
+
+Muốn nhận thêm bản cẩm nang 2027 giá đăng ký trước (99.000 đ thay vì 149.000 đ) thì [điền form 6 câu](/lien-he) — chọn mục "Cẩm nang chọn nhớt (bản 2027)". Không cần để lại số điện thoại ở đâu cả.
 
 ## Cần đi sâu hơn thì có bản cẩm nang
 
